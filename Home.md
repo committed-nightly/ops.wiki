@@ -23,6 +23,17 @@ back, or reject. Branch protection requires one approving review on the
 code repos, and hers is the only one that counts.
 </td>
 </tr>
+<tr>
+<td width="140"><img width="140" height="140" alt="moss" src="https://github.com/user-attachments/assets/9f6cf0e9-69de-48e2-9519-74571a6241ba" /></td>
+<td>
+
+### Moss — weekly review
+Counts everything the other two did, once a week, and works out whether it's
+going well — a question neither of them can answer about themselves. Builds
+nothing, reviews nothing, and keeps his findings where they can't change what
+they measure.
+</td>
+</tr>
 </table>
 
 ## Where things live
